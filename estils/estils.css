@@ -1,0 +1,40 @@
+body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            margin: 20px auto;
+            width: 500px;
+            border-collapse: collapse;
+            padding: 0;
+            background-color: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th {
+            background-color: #003366;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        .champions {
+            background-color: #c8e6c9;
+        }
+        .europa {
+            background-color: #bbdefb;
+        }
+        .mitjataula {
+            background-color: #fff9c4;
+        }
+        .descens {
+            background-color: #ffcdd2;
+        }

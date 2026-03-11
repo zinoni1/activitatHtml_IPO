@@ -1,0 +1,84 @@
+#wrap {
+    width: 800px; 
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+}
+
+.menu-superior {
+    width: 600px; 
+    height: 50px;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 10px;
+}
+
+.menu-superior a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#container {
+    display: flex;
+    margin-top: 10px;
+}
+
+.menu-lateral {
+    width: 150px; 
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-right: 1px solid #ccc;
+}
+
+.menu-lateral h3 {
+    font-size: 1.1em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.menu-lateral ul {
+    padding: 0;
+}
+
+.menu-lateral li {
+    margin-bottom: 8px;
+}
+
+.menu-lateral a {
+    text-decoration: none;
+    color: #0066cc;
+    font-size: 0.9em;
+}
+
+.contingut {
+    padding: 20px;
+}
+
+
+/* Part 5 */
+.imatge-rollover {
+    width: 100%;
+    margin-top: 10px;
+
+}
+.imatge-rollover:hover {
+ filter: brightness(80%);
+    transform: rotateX(180deg);
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.enquesta-contingut {
+    width: 600px;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e9e9e9;
+    border: 1px solid #ccc;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 40px;
+    justify-content: center;
+}
